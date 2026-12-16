@@ -1,8 +1,10 @@
-## Welcome to the profile of a novice developer 🧑‍💻​
+## There is a difference between knowing the path
+and walking the path.
+🌐
 ### Brazilian
 ### 30yo
-### Analysis and systems development studant at FMU
-
+### Technology and dev student
+👨‍💻
 <div>
    <a href="https://github.com/VCTRdvlpr">
    <img height="300em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VCTRdvlpr&layout=normal&langs_count=7&theme=chartreuse-dark"/>
