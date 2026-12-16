@@ -1,6 +1,6 @@
 ## Welcome to the profile of a novice developer 🧑‍💻​
 ### Brazilian
-### 28yo
+### 30yo
 ### Analysis and systems development studant at FMU
 
 <div>
