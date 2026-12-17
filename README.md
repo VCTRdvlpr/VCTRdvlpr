@@ -1,5 +1,5 @@
-## There is a difference between knowing the path
-and walking the path.
+## "There is a difference between knowing the path
+and walking the path."
 🌐
 ### Brazilian
 ### 30yo
